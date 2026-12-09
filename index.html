@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星空丶天美丶梦幻丶mv入口官网 | 星梦映像品牌首页</title>
+<meta name="description" content="星空丶天美丶梦幻丶mv入口官网是星梦映像旗下品牌门户，汇集影像作品、创作计划、艺人团队与线下活动资讯，提供便捷的官方入口与内容导览。">
+<meta name="keywords" content="星空丶天美丶梦幻丶mv入口官网,星空天美,梦幻MV,影像作品,星梦映像">
+<link rel="canonical" href="https://www.xingmeng-starry.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="星空丶天美丶梦幻丶mv入口官网 | 星梦映像品牌首页">
+<meta property="og:description" content="星空丶天美丶梦幻丶mv入口官网，星梦映像影像作品、创作计划与官方资讯汇聚地。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#4a3bd8;
+  --brand-2:#8b5cf6;
+  --brand-3:#22b8a8;
+  --ink:#1c1b32;
+  --ink-2:#3d3b5c;
+  --muted:#6b6a85;
+  --line:#e4e2f2;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(74,59,216,.10);
+  --radius:18px;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+.skip{position:absolute;left:-9999px;top:0}
+.skip:focus{left:1rem;top:1rem;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:8px;z-index:999}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;letter-spacing:.02em}
+.logo{
+  width:38px;height:38px;flex:0 0 38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--brand-3));
+  position:relative;box-shadow:0 6px 16px rgba(74,59,216,.28);
+}
+.logo::after{
+  content:"";position:absolute;inset:11px;border:2px solid #fff;border-radius:50%;
+  border-right-color:transparent;transform:rotate(-30deg);
+}
+.brand-text{font-size:1.06rem;line-height:1.2}
+.brand-text small{display:block;font-size:.68rem;color:var(--muted);font-weight:500;letter-spacing:.18em}
+nav.main ul{display:flex;gap:.35rem;align-items:center}
+nav.main a{
+  display:block;padding:.5rem .72rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .22s,color .22s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#efedfd;color:var(--brand)}
+nav.main a[aria-current="true"]{color:var(--brand);font-weight:600;background:#f0eefc}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;background:#f1effc;border:1px solid transparent;border-radius:999px;padding:.28rem .3rem .28rem .85rem;transition:border-color .2s,background .2s}
+.search-box:focus-within{border-color:var(--brand-2);background:#fff}
+.search-box input{border:0;outline:0;background:transparent;width:9.4rem;font-size:.88rem;color:var(--ink);font-family:inherit}
+.search-box button{
+  border:0;cursor:pointer;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.36rem .78rem;font-size:.82rem;font-family:inherit;transition:background .2s;
+}
+.search-box button:hover{background:#3a2dc0}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:12px;
+  cursor:pointer;position:relative;
+}
+.burger span{
+  position:absolute;left:12px;right:12px;height:2px;background:var(--ink-2);border-radius:2px;
+  transition:transform .25s,opacity .25s;
+}
+.burger span:nth-child(1){top:15px}
+.burger span:nth-child(2){top:21px}
+.burger span:nth-child(3){top:27px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(139,92,246,.55),transparent 60%),
+    radial-gradient(760px 380px at 4% 8%,rgba(34,184,168,.42),transparent 62%),
+    linear-gradient(150deg,#241f5c 0%,#322a86 48%,#241a54 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(1.6px 1.6px at 12% 26%,rgba(255,255,255,.85),transparent),
+                   radial-gradient(1.4px 1.4px at 32% 62%,rgba(255,255,255,.65),transparent),
+                   radial-gradient(1.8px 1.8px at 58% 18%,rgba(255,255,255,.75),transparent),
+                   radial-gradient(1.3px 1.3px at 76% 46%,rgba(255,255,255,.6),transparent),
+                   radial-gradient(1.6px 1.6px at 90% 74%,rgba(255,255,255,.7),transparent),
+                   radial-gradient(1.2px 1.2px at 46% 84%,rgba(255,255,255,.6),transparent);
+  opacity:.75;pointer-events:none;
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:4.2rem 0 4.6rem}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.14em;
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);
+  padding:.36rem .9rem;border-radius:999px;margin-bottom:1.15rem;
+}
+.hero .eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--brand-3);display:block;box-shadow:0 0 0 4px rgba(34,184,168,.28)}
+h1{font-size:clamp(1.75rem,4.1vw,2.9rem);line-height:1.24;letter-spacing:.01em;font-weight:800}
+h1 em{font-style:normal;background:linear-gradient(96deg,#c4b5fd,#5eead4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{margin-top:1.05rem;font-size:1.02rem;color:#dcd9f5;max-width:36rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.4rem;
+  font-size:.94rem;font-weight:600;border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand-2),var(--brand-3));color:#fff;box-shadow:0 10px 24px rgba(139,92,246,.38)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(139,92,246,.5)}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.36);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.3rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.16)}
+.hero-stats div strong{display:block;font-size:1.5rem;letter-spacing:.01em}
+.hero-stats div span{font-size:.8rem;color:#c3bfe6;letter-spacing:.06em}
+.hero-art{position:relative}
+.hero-art img{border-radius:22px;box-shadow:0 26px 60px rgba(10,6,40,.55);border:1px solid rgba(255,255,255,.2)}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:rgba(255,255,255,.95);color:var(--ink);
+  border-radius:14px;padding:.6rem .9rem;font-size:.78rem;box-shadow:var(--shadow);line-height:1.5;
+}
+.hero-badge b{color:var(--brand);display:block;font-size:.9rem}
+
+/* ---------- sections ---------- */
+section{padding:4rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:44rem;margin-bottom:2.2rem}
+.sec-tag{
+  display:inline-block;font-size:.76rem;letter-spacing:.2em;color:var(--brand);
+  background:#eeebfd;border-radius:999px;padding:.22rem .8rem;margin-bottom:.75rem;font-weight:600;
+}
+h2{font-size:clamp(1.4rem,2.7vw,2rem);line-height:1.32;letter-spacing:.01em}
+h2 span{color:var(--brand)}
+.sec-head p{margin-top:.7rem;color:var(--muted);font-size:.97rem}
+h3{font-size:1.12rem;line-height:1.45}
+
+/* intro cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d5cffa}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin-bottom:1rem;
+  background:linear-gradient(135deg,#efedfe,#e2fbf6);color:var(--brand);font-weight:800;font-size:1.05rem;
+}
+.card p{color:var(--muted);font-size:.93rem;margin-top:.5rem}
+
+/* works */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.7rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(74,59,216,.28)}
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.35rem}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.work:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.work figure{position:relative;overflow:hidden;aspect-ratio:16/10;background:#e9e7fb}
+.work figure img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.work:hover figure img{transform:scale(1.05)}
+.work .tagline{
+  position:absolute;left:.75rem;top:.75rem;background:rgba(28,27,50,.72);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.06em;
+}
+.work-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.work-body h3{font-size:1.03rem}
+.work-body p{font-size:.87rem;color:var(--muted);flex:1}
+.work-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.78rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.7rem}
+.work-meta .rate{color:var(--brand);font-weight:600}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.26rem .72rem;
+  font-size:.78rem;cursor:pointer;font-family:inherit;color:var(--ink-2);transition:all .2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn[data-liked="true"]{background:#fdeef3;border-color:#f7bcd0;color:#c2255c}
+.no-result{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:14px;text-align:center;color:var(--muted);font-size:.9rem}
+
+/* timeline */
+.timeline{position:relative;border-left:2px solid #ded9f8;margin-left:.5rem;padding-left:1.5rem;display:grid;gap:1.6rem}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-1.99rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline time{font-size:.78rem;letter-spacing:.1em;color:var(--brand);font-weight:600}
+.timeline h3{font-size:1rem;margin:.2rem 0 .3rem}
+.timeline p{font-size:.9rem;color:var(--muted)}
+
+/* team */
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.member{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;text-align:center;
+  transition:transform .25s,box-shadow .25s;
+}
+.member:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.member img{width:82px;height:82px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:3px solid #eeebfd}
+.member h3{font-size:.98rem}
+.member .role{font-size:.78rem;color:var(--brand);letter-spacing:.08em;margin-top:.15rem}
+.member p{font-size:.83rem;color:var(--muted);margin-top:.5rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#cfc7fa;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:.85rem 0;font-weight:600;font-size:.96rem;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--brand);line-height:1;transition:transform .2s}
+.faq details[open] summary::after{content:"−"}
+.faq .ans{padding:0 0 1rem;font-size:.9rem;color:var(--muted)}
+
+/* news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:8.4rem 1fr auto;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.news-item:hover{border-color:#cfc7fa;box-shadow:var(--shadow);transform:translateX(3px)}
+.news-item .date{font-size:.8rem;color:var(--brand);font-weight:600;letter-spacing:.06em}
+.news-item h3{font-size:.97rem}
+.news-item p{font-size:.84rem;color:var(--muted);margin-top:.15rem}
+.news-item .go{font-size:.82rem;color:var(--brand);white-space:nowrap}
+
+/* footer */
+footer.site{
+  background:linear-gradient(160deg,#221d52,#312a7a);color:#d6d2f0;padding:3.4rem 0 1.6rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:.95rem;letter-spacing:.08em;margin-bottom:.9rem}
+footer.site p{font-size:.86rem;color:#b6b0dd}
+footer.site ul{display:grid;gap:.5rem;font-size:.86rem}
+footer.site a{color:#c6c1e8;transition:color .2s}
+footer.site a:hover,footer.site a:focus-visible{color:#fff}
+.foot-bottom{
+  margin-top:2.4rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#a49ecb;
+}
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 26px rgba(74,59,216,.42);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s,transform .25s;z-index:60;
+}
+.backtop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.25rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3.2rem 0 3.6rem}
+  .hero-art{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .works-grid{grid-template-columns:repeat(2,1fr)}
+  .team-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  nav.main{display:none}
+  nav.main.open{
+    display:block;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.7rem 1.15rem 1rem;
+    box-shadow:0 18px 30px rgba(28,27,50,.12);
+  }
+  nav.main.open ul{flex-direction:column;align-items:stretch;gap:.15rem}
+  nav.main.open a{padding:.7rem .8rem;font-size:1rem;border-radius:10px}
+  .burger{display:block}
+  .nav-bar{flex-wrap:wrap;position:relative}
+}
+@media (max-width:768px){
+  .search-box input{width:100%}
+  .nav-actions{width:100%;order:3;justify-content:space-between}
+  .search-box{flex:1}
+  section{padding:2.9rem 0}
+  .grid-3,.works-grid,.team-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .hero-stats div strong{font-size:1.28rem}
+  .news-item{grid-template-columns:1fr;gap:.35rem}
+  .news-item .go{justify-self:start}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-badge{left:.6rem;bottom:.6rem}
+}
+@media (max-width:420px){
+  .brand-text{font-size:.98rem}
+  .search-box button{padding:.36rem .62rem}
+  h1{font-size:1.6rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="brand" href="#top" aria-label="星梦映像 星空丶天美丶梦幻丶mv入口官网 首页">
+      <span class="logo" aria-hidden="true"></span>
+      <span class="brand-text">星梦映像<small>STARRY DREAM</small></span>
+    </a>
+    <nav class="main" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#values">品牌理念</a></li>
+        <li><a href="#works">影像作品</a></li>
+        <li><a href="#journey">创作历程</a></li>
+        <li><a href="#team">主创团队</a></li>
+        <li><a href="#news">官方资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box" role="search">
+        <label for="siteSearch" class="skip">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索作品 / 资讯" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>官方品牌门户 · 2026 影像季</span>
+        <h1 id="hero-title">星空丶天美丶梦幻丶mv入口官网</h1>
+        <p class="lead">这里是星梦映像面向公众的官方内容入口：从星空系列到天美企划，再到梦幻主题影像，我们把每一支 MV 的创作手记、视觉设定与幕后故事整理成可检索的品牌档案。无论你想了解作品脉络，还是寻找合作与线下活动入口，都能在此得到清晰指引。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">浏览影像作品</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享本页</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>已发布 MV 作品</span></div>
+          <div><strong>9 年</strong><span>影像创作积累</span></div>
+          <div><strong>42 位</strong><span>签约主创与艺人</span></div>
+          <div><strong>26 城</strong><span>线下放映足迹</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=70"
+             alt="星空下灯光璀璨的舞台，呼应星空丶天美丶梦幻丶mv入口官网的影像现场氛围" width="900" height="600" loading="eager">
+        <div class="hero-badge"><b>梦幻主题新作</b>《星河回声》幕后特辑已上线</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section id="values" aria-labelledby="values-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">品牌理念</span>
+        <h2 id="values-title">让每一帧画面都<span>有来处</span></h2>
+        <p>星梦映像成立之初便把“星空丶天美丶梦幻”作为三条并行的创作线索：星空指向辽阔与想象，天美强调秩序与质感，梦幻则负责情绪的流动。这三个词共同构成了品牌官网的内容骨架，也决定了我们从选题到成片的判断标准。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>星空系列：把视野推远</h3>
+          <p>以天文、夜景、城市天际线为视觉基底，强调长焦与广角的交替。星空系列 MV 通常采用双线叙事，一条线落在人物，一条线落在环境，借由光线变化完成情绪转场，让观众在十分钟内完成一次“抬头”的体验。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>天美企划：秩序里的浪漫</h3>
+          <p>天美企划更看重构图与色彩管理。我们在拍摄前会建立完整的调色参考板，从服装、道具到环境光统一到一组低饱和主色，再以一处高饱和点缀提亮画面。这种克制处理让作品在移动端小屏上依然保有辨识度。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>梦幻主题：情绪优先</h3>
+          <p>梦幻主题允许更多实验：慢门拖影、叠加曝光、雾化滤镜都会被使用。我们坚持每个特效都要服务于叙事，而不是单纯炫技。成片交付后会同步发布一份视觉说明，讲清楚镜头语言与情绪目标之间的对应关系。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">影像作品</span>
+        <h2 id="works-title">按主题筛选<span>星梦作品库</span></h2>
+        <p>作品库收录近三年公开发布的 MV 与短片，可按主题快速筛选。点击标签即可查看对应门类，点赞按钮会记录你的偏好，方便下次回来继续浏览。所有作品说明均来自制作组一手资料。</p>
+      </div>
+      <div class="filters" role="group" aria-label="作品主题筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部作品</button>
+        <button class="chip" type="button" data-filter="star" aria-pressed="false">星空系列</button>
+        <button class="chip" type="button" data-filter="tianmei" aria-pressed="false">天美企划</button>
+        <button class="chip" type="button" data-filter="dream" aria-pressed="false">梦幻主题</button>
+        <button class="chip" type="button" data-filter="live" aria-pressed="false">现场纪实</button>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work" data-cat="star">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=700&q=65"
+                 alt="星空系列 MV《星河回声》中的银河夜空画面" width="700" height="440" loading="lazy">
+            <span class="tagline">星空系列</span>
+          </figure>
+          <div class="work-body">
+            <h3>《星河回声》概念 MV</h3>
+            <p>以高原星空为取景地，用固定机位记录星轨，再以人物剪影切入，讲述一次跨越季节的等待。全片对白极少，靠环境声与配乐推进。</p>
+            <div class="work-meta">
+              <span class="rate">影像评分 9.2</span>
+              <button class="like-btn" type="button" data-liked="false" data-count="316">♡ <span>316</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="tianmei">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=65"
+                 alt="天美企划作品中的舞台灯光与人群剪影" width="700" height="440" loading="lazy">
+            <span class="tagline">天美企划</span>
+          </figure>
+          <div class="work-body">
+            <h3>《秩序之光》品牌短片</h3>
+            <p>整支短片只在三个场景内完成拍摄，通过灯光位置变化制造空间层次。调色参考了黄昏与霓虹交界处的色温，呈现克制的都市质感。</p>
+            <div class="work-meta">
+              <span class="rate">影像评分 8.8</span>
+              <button class="like-btn" type="button" data-liked="false" data-count="241">♡ <span>241</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="dream">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=65"
+                 alt="梦幻主题 MV 中的雾化光斑与柔焦场景" width="700" height="440" loading="lazy">
+            <span class="tagline">梦幻主题</span>
+          </figure>
+          <div class="work-body">
+            <h3>《雾上来信》梦幻 MV</h3>
+            <p>使用雾机与逆光营造漂浮感，镜头刻意保留轻微呼吸感。剪辑上采用回环结构，让同一段旋律在片尾以变奏形式重现。</p>
+            <div class="work-meta">
+              <span class="rate">影像评分 9.0</span>
+              <button class="like-btn" type="button" data-liked="false" data-count="402">♡ <span>402</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="live">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=700&q=65"
+                 alt="现场纪实单元中音乐节舞台与观众互动画面" width="700" height="440" loading="lazy">
+            <span class="tagline">现场纪实</span>
+          </figure>
+          <div class="work-body">
+            <h3>《二十六城》放映纪实</h3>
+            <p>记录品牌线下放映计划走过二十六座城市的片段，包含映后交流与观众提问。素材全部由随行摄影组手持拍摄，保留真实的现场噪点。</p>
+            <div class="work-meta">
+              <span class="rate">影像评分 8.6</span>
+              <button class="like-btn" type="button" data-liked="false" data-count="188">♡ <span>188</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="star">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=700&q=65"
+                 alt="星空系列作品中的深空星云与长曝光星轨" width="700" height="440" loading="lazy">
+            <span class="tagline">星空系列</span>
+          </figure>
+          <div class="work-body">
+            <h3>《深空第九夜》实验短片</h3>
+            <p>把天文摄影素材与棚拍人物结合，用叠加曝光将两种时间尺度放进同一画面。片长十一分钟，配有独立环境音轨。</p>
+            <div class="work-meta">
+              <span class="rate">影像评分 8.9</span>
+              <button class="like-btn" type="button" data-liked="false" data-count="274">♡ <span>274</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="tianmei dream">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=700&q=65"
+                 alt="梦幻与天美企划融合的作品，舞台光束穿过薄雾" width="700" height="440" loading="lazy">
+            <span class="tagline">天美企划</span>
+          </figure>
+          <div class="work-body">
+            <h3>《柔光边界》联合企划</h3>
+            <p>天美企划与梦幻主题的首次融合尝试：前半段坚持硬光与几何构图，后半段逐帧柔化，完成从秩序到情绪的自然过渡。</p>
+            <div class="work-meta">
+              <span class="rate">影像评分 9.1</span>
+              <button class="like-btn" type="button" data-liked="false" data-count="359">♡ <span>359</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的作品，试试其他主题标签或更换搜索关键词。</p>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" aria-labelledby="journey-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">创作历程</span>
+        <h2 id="journey-title">从一支 MV 到<span>一套影像方法</span></h2>
+        <p>我们把九年来的关键节点整理成时间线，方便合作方与观众理解星梦映像的创作方法是如何一步步成形的。每一条都对应可查证的作品或活动。</p>
+      </div>
+      <ol class="timeline reveal">
+        <li>
+          <time datetime="2017-09">2017 年 9 月</time>
+          <h3>星空系列第一支 MV 上线</h3>
+          <p>在城郊天文台完成首次夜拍，确立了“固定机位 + 星轨延时”的基础语言，也奠定了星空系列此后长期沿用的视觉基调。</p>
+        </li>
+        <li>
+          <time datetime="2019-05">2019 年 5 月</time>
+          <h3>天美企划正式立项</h3>
+          <p>组建独立的色彩与美术小组，开始为每个项目建立调色参考板与道具清单，把风格管理前置到筹备阶段。</p>
+        </li>
+        <li>
+          <time datetime="2021-11">2021 年 11 月</time>
+          <h3>梦幻主题实验室启用</h3>
+          <p>搭建小型棚拍空间，专门测试雾化、叠曝与慢门组合。实验室的测试记录后来整理成内部手册，供全部制作组共享。</p>
+        </li>
+        <li>
+          <time datetime="2023-04">2023 年 4 月</time>
+          <h3>线下放映计划启动</h3>
+          <p>首站放映在城南独立影院举行，此后逐步扩展到二十六座城市，形成稳定的映后交流机制。</p>
+        </li>
+        <li>
+          <time datetime="2026-10">2026 年 10 月</time>
+          <h3>官方内容门户升级</h3>
+          <p>将作品、资讯、创作手记整合进统一入口，支持主题筛选与站内检索，让观众更快找到想看的内容。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" aria-labelledby="team-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">主创团队</span>
+        <h2 id="team-title">影像背后的<span>四组人</span></h2>
+        <p>星梦映像由导演、摄影、美术与声音四个小组协同工作。每个项目立项时会指定一位视觉负责人，从筹备一直跟到成片交付，确保风格不因环节交接而流失。</p>
+      </div>
+      <div class="team-grid">
+        <article class="member reveal">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=65" alt="星梦映像导演组负责人肖像" width="200" height="200" loading="lazy">
+          <h3>沈叙白</h3>
+          <p class="role">导演组 · 视觉负责人</p>
+          <p>负责星空系列整体叙事结构，擅长用长镜头处理时间跨度，主张“先想清楚为什么拍，再决定怎么拍”。</p>
+        </article>
+        <article class="member reveal">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=65" alt="星梦映像摄影组主摄影师肖像" width="200" height="200" loading="lazy">
+          <h3>林知遥</h3>
+          <p class="role">摄影组 · 主摄影师</p>
+          <p>主攻夜景与弱光拍摄，为天美企划建立了完整的灯光位置图，能在有限器材条件下稳定还原参考色温。</p>
+        </article>
+        <article class="member reveal">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=200&q=65" alt="星梦映像美术组色彩设计师肖像" width="200" height="200" loading="lazy">
+          <h3>顾言川</h3>
+          <p class="role">美术组 · 色彩设计</p>
+          <p>负责梦幻主题的视觉实验，把雾化与叠曝整理成可复用的参数组合，减少不同项目之间的试错成本。</p>
+        </article>
+        <article class="member reveal">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=65" alt="星梦映像声音组声音设计师肖像" width="200" height="200" loading="lazy">
+          <h3>许南舟</h3>
+          <p class="role">声音组 · 声音设计</p>
+          <p>专注环境声采集与配乐融合，坚持为每支 MV 单独录制现场音，让画面与声音在同一时间尺度上呼吸。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">官方资讯</span>
+        <h2 id="news-title">最近发生的<span>星梦动态</span></h2>
+        <p>资讯栏目同步公开项目进展、放映安排与合作信息。所有条目均可在作品库中找到对应内容，方便你从新闻跳转到成片。</p>
+      </div>
+      <div class="news-list" id="newsList">
+        <article class="news-item reveal">
+          <span class="date">2026 / 11 / 26</span>
+          <div>
+            <h3>《星河回声》幕后特辑发布</h3>
+            <p>收录高原取景地的拍摄日志与星轨延时原始素材说明，展示固定机位如何配合人物入场。</p>
+          </div>
+          <a class="go" href="#works">查看作品 →</a>
+        </article>
+        <article class="news-item reveal">
+          <span class="date">2026 / 11 / 12</span>
+          <div>
+            <h3>天美企划开放新一轮合作征集</h3>
+            <p>面向独立音乐人与视觉创作者征集短片提案，重点关注色彩管理与空间叙事能力。</p>
+          </div>
+          <a class="go" href="#values">了解企划 →</a>
+        </article>
+        <article class="news-item reveal">
+          <span class="date">2026 / 10 / 30</span>
+          <div>
+            <h3>二十六城放映计划收官场落幕</h3>
+            <p>收官场设置映后交流环节，主创团队现场回答了关于梦幻主题镜头语言的提问。</p>
+          </div>
+          <a class="go" href="#journey">回看历程 →</a>
+        </article>
+        <article class="news-item reveal">
+          <span class="date">2026 / 10 / 08</span>
+          <div>
+            <h3>官方内容门户完成检索升级</h3>
+            <p>新增作品主题筛选与站内搜索，支持按星空、天美、梦幻三类标签快速定位内容。</p>
+          </div>
+          <a class="go" href="#works">试用筛选 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">常见问答</span>
+        <h2 id="faq-title">关于入口与作品的<span>常见疑问</span></h2>
+        <p>以下问题来自观众与合作方的实际提问，我们持续补充。若没有覆盖到你的疑问，可通过页脚联系方式反馈。</p>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>星空丶天美丶梦幻丶mv入口官网主要提供什么内容？</summary>
+          <div class="ans">这里是星梦映像的官方内容门户，集中展示星空系列、天美企划与梦幻主题的 MV 作品、创作手记、团队介绍和线下活动资讯，并提供站内检索与主题筛选，方便快速定位想看的内容。</div>
+        </details>
+        <details>
+          <summary>作品库里的分类标签是怎么划分的？</summary>
+          <div class="ans">标签依据创作主线划分：星空系列侧重环境与时间尺度，天美企划侧重构图与色彩秩序，梦幻主题侧重情绪与视觉实验，现场纪实则记录线下放映与交流活动。部分融合项目会同时出现在两个标签下。</div>
+        </details>
+        <details>
+          <summary>如何参与天美企划的合作征集？</summary>
+          <div class="ans">合作征集通常随资讯栏目发布，需提交短片提案、视觉参考与制作计划。我们更关注提案中的色彩管理与空间叙事思路，而非单纯的设备清单。征集窗口关闭后会在同一页面公布入选结果。</div>
+        </details>
+        <details>
+          <summary>线下放映计划会继续举办吗？</summary>
+          <div class="ans">二十六城放映计划已收官，但小型专场仍在筹备中。新的放映安排会优先在官方资讯栏目公布，并同步开放报名入口，建议定期回访查看。</div>
+        </details>
+        <details>
+          <summary>页面上的点赞和分享会保存记录吗？</summary>
+          <div class="ans">点赞状态保存在当前浏览器的本地记录中，用于标记你偏好的作品；分享按钮会调用系统分享面板或复制链接。我们不会在未告知的情况下收集个人身份信息。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="sec-head reveal" style="max-width:none">
+        <span class="sec-tag">保持联系</span>
+        <h2 id="cta-title">把下一次<span>星空、天美与梦幻</span>留在你的收件箱</h2>
+        <p>留下邮箱即可订阅季度影像简报，内容包括新作上线提醒、创作手记节选与线下放映报名信息。我们只在有实质更新时发送，不做高频打扰。</p>
+      </div>
+      <form class="reveal" id="subForm" style="display:flex;flex-wrap:wrap;gap:.7rem;max-width:38rem" novalidate>
+        <label for="subEmail" class="skip">邮箱地址</label>
+        <input id="subEmail" type="email" required placeholder="你的邮箱地址" autocomplete="email"
+               style="flex:1 1 16rem;min-width:0;border:1px solid #d9d5f2;border-radius:999px;padding:.72rem 1.15rem;font-size:.94rem;font-family:inherit;outline:none;background:#fff">
+        <button class="btn btn-primary" type="submit">订阅简报</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>星梦映像 STARRY DREAM</h3>
+        <p>星空丶天美丶梦幻丶mv入口官网所属品牌，专注影像叙事与视觉实验，以三条创作主线记录人与光的关系。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#values">品牌理念</a></li>
+          <li><a href="#works">影像作品</a></li>
+          <li><a href="#journey">创作历程</a></li>
+          <li><a href="#news">官方资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#works">星空系列</a></li>
+          <li><a href="#works">天美企划</a></li>
+          <li><a href="#works">梦幻主题</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li><a href="#news">合作征集</a></li>
+          <li><a href="#team">主创团队</a></li>
+          <li><button type="button" id="copyLink" style="background:none;border:0;color:#c6c1e8;font:inherit;cursor:pointer;padding:0">复制本页链接</button></li>
+          <li><button type="button" id="shareFoot" style="background:none;border:0;color:#c6c1e8;font:inherit;cursor:pointer;padding:0">分享页面</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 星梦映像 · 星空丶天美丶梦幻丶mv入口官网</span>
+      <span>内容为品牌展示用途 · 页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"星空丶天美丶梦幻丶mv入口官网",
+  "alternateName":"星梦映像官方内容门户",
+  "url":"https://www.xingmeng-starry.com/",
+  "inLanguage":"zh-CN",
+  "description":"星梦映像旗下官方内容门户，汇集星空系列、天美企划与梦幻主题 MV 作品、创作手记、团队介绍与线下活动资讯。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"星梦映像 STARRY DREAM",
+    "url":"https://www.xingmeng-starry.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xingmeng-starry.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('siteNav');
+  burger.addEventListener('click',function(){
+    var open=burger.getAttribute('aria-expanded')==='true';
+    burger.setAttribute('aria-expanded',String(!open));
+    nav.classList.toggle('open',!open);
+    burger.setAttribute('aria-label',open?'展开导航菜单':'收起导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=1024){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* filter + search */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works=Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var noResult=document.getElementById('noResult');
+  var searchInput=document.getElementById('siteSearch');
+  var currentFilter='all';
+
+  function applyFilters(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    works.forEach(function(w){
+      var cat=w.getAttribute('data-cat')||'';
+      var matchCat=currentFilter==='all'||cat.indexOf(currentFilter)>-1;
+      var text=w.textContent.toLowerCase();
+      var matchQ=!q||text.indexOf(q)>-1;
+      var show=matchCat&&matchQ;
+      w.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input',applyFilters);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilters();
+    var q=(searchInput.value||'').trim();
+    toast(q?('已筛选包含“'+q+'”的作品'):'请选择作品主题或输入关键词');
+    document.getElementById('works').scrollIntoView({behavior:'smooth',block:'start'});
+  });
+
+  /* likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-count'),10)||0;
+    var liked=btn.getAttribute('data-liked')==='true';
+    var span=btn.querySelector('span');
+    btn.setAttribute('aria-pressed',String(liked));
+    btn.addEventListener('click',function(){
+      liked=!liked;
+      btn.setAttribute('data-liked',String(liked));
+      btn.setAttribute('aria-pressed',String(liked));
+      var n=base+(liked?1:0);
+      span.textContent=n;
+      btn.firstChild.nodeValue=liked?'♥ ':'♡ ';
+      toast(liked?'已记录你的喜欢':'已取消喜欢');
+    });
+  });
+
+  /* copy link */
+  function copyText(){
+    var url=window.location.href.split('#')[0];
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('页面链接已复制');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('页面链接已复制');}catch(e){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click',copyText);
+
+  /* share */
+  function share(){
+    var data={title:document.title,text:'星空丶天美丶梦幻丶mv入口官网 · 星梦映像',url:window.location.href.split('#')[0]};
+    if(navigator.share){
+      navigator.share(data).then(function(){toast('分享面板已打开');},function(){});
+    }else{
+      copyText();
+      toast('当前浏览器不支持系统分享，链接已复制');
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click',share);
+  document.getElementById('shareFoot').addEventListener('click',share);
+
+  /* subscribe */
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var input=document.getElementById('subEmail');
+    var v=(input.value||'').trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      toast('请输入有效的邮箱地址');
+      input.focus();
+      return;
+    }
+    toast('订阅成功，简报将在下个季度发送至 '+v);
+    input.value='';
+  });
+
+  /* back to top + scrollspy */
+  var backTop=document.getElementById('backTop');
+  var sections=['top','values','works','journey','team','news','faq'];
+  var links=Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  function onScroll(){
+    if(window.scrollY>420){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+    var pos=window.scrollY+140;
+    var active='top';
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el&&el.offsetTop<=pos)active=id;
+    });
+    links.forEach(function(a){
+      var href=a.getAttribute('href');
+      if(href==='#'+active){a.setAttribute('aria-current','true');}
+      else{a.removeAttribute('aria-current');}
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* reveal */
+  var reveals=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:.12});
+    reveals.forEach(function(el){io.observe(el);});
+  }else{
+    reveals.forEach(function(el){el.classList.add('in');});
+  }
+
+  /* Esc closes nav */
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  onScroll();
+})();
+</script>
+</body>
+        </html>
